@@ -1,0 +1,5 @@
+- [API docs 📚 🚀](https://github.com/JulianPasquale/venmo-api/wiki/API-docs)
+- [Business rules docs 🤑 💰](https://github.com/JulianPasquale/venmo-api/wiki/Business-rules)
+- [Classes modeling 📄](https://github.com/JulianPasquale/venmo-api/wiki/Classes-modeling)
+- [Database modeling 💾](https://github.com/JulianPasquale/venmo-api/wiki/Database-modeling)
+- [Future work ⏩](https://github.com/JulianPasquale/venmo-api/wiki/Future-work)
