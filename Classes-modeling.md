@@ -1,5 +1,3 @@
-# Classes modeling
-
 The app has some classes to model the entities and relations for the business logic.
 
 ### User
